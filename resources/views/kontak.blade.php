@@ -9,7 +9,7 @@
         <div class="kontak-info">
             <h2>Informasi Kontak</h2>
             <p><strong>Alamat:</strong> Jl. Surabaya Jaya No. 123, Surabaya</p>
-            <p><strong>Email:</strong> aditolongindit@gmail.com</p>
+            <p><strong>Email:</strong> afusion@gmail.com</p>
             <p><strong>Telepon:</strong> (021) 12345678</p>
         </div>
         

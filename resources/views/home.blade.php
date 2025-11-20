@@ -3,7 +3,7 @@
 @section('content')
     <section class="hero-section">
         <div class="hero-content">
-            <h1>Selamat Datang di Adit Tolongin Dit</h1>
+            <h1>Selamat Datang di A-FUSION</h1>
             <p>Solusi Inovatif untuk Bisnis Anda.</p>
             <a href="/layanan" class="hero-button">Lihat Layanan Kami</a>
         </div>

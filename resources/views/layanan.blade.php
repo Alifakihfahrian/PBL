@@ -98,7 +98,7 @@
 
                     <div class="swiper-slide">
                         <div class="service-box">
-                            <img src="https://cdn.pixabay.com/photo/2017/01/22/22/10/brand-2001219_1280.jpg" alt="Branding">
+                            <img src="https://dashboard.primakara.ac.id/uploads/small_Visual_Branding_62335b1bf3.jpeg" alt="Branding">
                             <h3>Branding</h3>
                             <p>Ciptakan identitas tak terlupakan. Kami merancang logo dan brand voice yang kuat.</p>
                         </div>

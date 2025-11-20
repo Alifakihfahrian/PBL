@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ADIT Company Profile</title>
+    <title>A-FUSION Company Profile</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,24 +15,43 @@
 <body class="body-fade-in">
 
     <header>
-        <nav>
-            <a href="/" class="brand-logo">ADIT</a>
-            <div class="nav-links">
-                <a href="/">Home</a>
-                <a href="/tentang">Tentang Kami</a>
-                <a href="/layanan">Layanan</a>
-                <a href="/portfolio">Portfolio</a>
-                <a href="/kontak">Kontak</a>
+    <nav>
+        <div class="nav-left">
+            <a href="/" class="brand-logo">
+                <img src="img/logo.png" alt="A-FUSION Logo" style="height: 90px;">
+            </a>
+        </div>
+
+        <div class="nav-center">
+            <a href="/">Home</a>
+            <a href="/tentang">Tentang Kami</a>
+            <a href="/layanan">Layanan</a>
+            <a href="/portfolio">Portfolio</a>
+            <a href="/kontak">Kontak</a>
+        </div>
+
+        <div class="nav-right">
+            
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <button type="button"><i class="fas fa-search"></i></button>
             </div>
-        </nav>
-    </header>
+
+            <div class="header-icons">
+                <a href="#" class="icon-link"><i class="far fa-bell"></i></a>
+                <a href="#" class="icon-link"><i class="far fa-user"></i></a>
+            </div>
+            
+        </div>
+    </nav>
+</header>
 
     <main>
         @yield('content')
     </main>
 
     <footer>
-        <p>&copy; 2025 ADIT. All rights reserved.</p>
+        <p>&copy; 2025 A-FUSION. All rights reserved.</p>
     </footer>
 
 

@@ -31,7 +31,7 @@
             <div class="project-item">
                 <img src="img/4.png" alt="Proyek 3">
                 <div class="project-info">
-                    <h3>Logo Rebranding Kopi ADIT</h3>
+                    <h3>Logo Rebranding Kopi Etlon</h3>
                     <p>Branding</p>
                 </div>
             </div>

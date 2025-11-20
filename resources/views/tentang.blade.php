@@ -3,12 +3,12 @@
 @section('content')
 
     <section class="page-header about-header">
-        <h1>Tentang ADIT</h1>
+        <h1>Tentang A-FUSION</h1>
     </section>
 
         <h2 class="section-title">Siapa Kami?</h2>
         <p style="text-align: center; max-width: 800px; margin: -20px auto 3rem auto; font-size: 1.1rem; color: #a0a0a0;">
-            ADIT adalah perusahaan solusi teknologi yang berdedikasi untuk membantu bisnis bertransformasi secara digital. 
+            A-FUSION adalah perusahaan solusi teknologi yang berdedikasi untuk membantu bisnis bertransformasi secara digital. 
             Kami percaya bahwa teknologi yang tepat dapat membuka potensi tak terbatas.
         </p>
 
